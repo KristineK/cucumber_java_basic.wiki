@@ -25,7 +25,7 @@ And you see error ""chromedriver" cannot be opened because the developer cannot 
 
 Open terminal, go into the "project folder"/lib. (So if you cloned it to /Users/username/code/selenium_java_basic, do:
 
-`cd /Users/username/code/selenium_java_basic/lib`
+`cd /Users/username/code/cucumber_java_basic/lib`
 
 And then execute:
 
